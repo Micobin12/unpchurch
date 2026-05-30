@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>United Nations Pentecostal Church - A Church for All Nations</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ========== TOP HEADER (Navy Blue Background) ========== -->
+<header class="top-header">
+    <div class="container top-header-container">
+        <div class="top-left">
+            <span class="follow-text">Follow us on Social Media:</span>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/UNPChurch"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.x.com/unpchurch"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.youtube.com/@unitednationspentecostalch9889"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.facebook.com/UNPChurch"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="top-search">
+            <form action="#">
+                <input type="text" placeholder="Search...">
+                <button type="submit"><i class="fa fa-search"></i></button>
+            </form>
+        </div>
+        <div class="top-actions">
+            <a href="give.html"><i class="fas fa-hand-holding-heart top-icon-red"></i> Give Online</a>
+            <span class="separator">|</span>
+            <a href="prayer.html"><i class="fas fa-praying-hands top-icon-gold"></i> Prayer Requests</a>
+            <span class="separator">|</span>
+            <a href="testimony.html"><i class="fas fa-comment-alt top-icon-gold"></i> Share a Testimony</a>
+        </div>
+    </div>
+</header>
+
+<!-- ========== MAIN NAVIGATION ========== -->
+<nav class="main-nav">
+    <div class="container nav-container">
+        <div class="logo">
+            <img src="unpchurch_logo.png" alt="UNPC Logo">
+            <div class="logo-text">
+                <!-- <span class="logo-un">UNITED NATIONS</span> -->
+                <!-- <span class="logo-pc">PENTECOSTAL CHURCH</span> -->
+                <!-- <span class="logo-slogan">A CHURCH FOR ALL NATIONS</span> -->
+            </div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">HOME</a></li>
+            <li><a href="about.html">ABOUT US</a></li>
+            <li><a href="contact.html">CONTACT US</a></li>
+            <li><a href="livebroadcast.html">LIVE BROADCAST</a></li>
+            <li><a href="pastors.html">OUR PASTORS</a></li>
+            <li class="dropdown">
+                <a href="events.html">EVENTS <i class="fa fa-caret-down"></i></a>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+<!-- ========== HERO SLIDER (10 banner slots, no text/buttons) ========== -->
+<section class="hero">
+    <div class="hero-slider">
+
+        <!-- SLIDE 1 — Replace src with your actual banner image -->
+        <div class="slide active">
+            <img src="inservice.png" alt="Worship with us">
+        </div>
+
+        <!-- SLIDE 2 — Replace src with your actual banner image -->
+        <div class="slide">
+            <img src="Pastor_preaching.png" alt="Pastor preaching">
+        </div>
+
+        <!-- SLIDE 3 — Replace src with your actual banner image -->
+        <div class="slide">
+            <img src="Prophetess_preaching.png" alt="Prophetess preaching">
+        </div>
+
+        <!-- SLIDE 4 — Replace src with your actual banner image -->
+        <div class="slide">
+            <img src="Discipleship_class.png" alt="Discipleship class">
+        </div>
+
+        <!-- SLIDE 5 — Replace src with your actual banner image -->
+        <div class="slide">
+            <img src="Partner.png" alt="Partner with us">
+        </div>
+
+        <!-- SLIDE 6 — Replace src with your actual banner image -->
+        <div class="slide">
+            <img src="Pastor_preaching.png" alt="Pastor preaching">
+        </div>
+
+        <!-- SLIDE 7 — Replace src with your actual banner image -->
+        <div class="slide">
+            <img src="Feed_the_hungry.png" alt="Feed the hungry">
+        </div>
+
+        <!-- SLIDE 8 — Replace src with your actual banner image -->
+        <div class="slide">
+            <img src="wellness_program.png" alt="wellness program">
+        </div>
+
+        <!-- SLIDE 8b — Replace src with your actual banner image -->
+        <div class="slide">
+            <img src="Prophetess_preaching.png" alt="Prophetess preaching">
+        </div>
+
+        <!-- SLIDE 9 — Replace src with your actual banner image -->
+        <div class="slide">
+            <img src="sow_seed.png" alt="sow a seed">
+        </div>
+
+        <!-- SLIDE 10 — Replace src with your actual banner image -->
+        <div class="slide">
+            <img src="prayer.png" alt="submit a prayer request">
+        </div>
+
+    </div>
+
+    <!-- Prev / Next Arrow Buttons -->
+    <button class="slider-btn prev" onclick="changeSlide(-1)"><i class="fas fa-chevron-left"></i></button>
+    <button class="slider-btn next" onclick="changeSlide(1)"><i class="fas fa-chevron-right"></i></button>
+
+    <!-- Pagination Dots (10 dots for 10 slides) -->
+    <div class="slider-pagination" id="sliderDots"></div>
+</section>
+
+<!-- ========== SERVICES / CARDS SECTION ========== -->
+<section class="services">
+    <div class="container grid-6">
+
+        <div class="service-card color-blue">
+            <div class="card-inner">
+                <div class="icon-circle blue-circle">
+                    <i class="fas fa-users"></i>
+                </div>
+                <div class="card-text">
+                    <h4>WHO WE ARE</h4>
+                    <p>A vibrant, Spirit-filled church committed to raising believers and transforming lives.</p>
+                    <a href="about.html" class="learn-more blue-link">LEARN MORE →</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="service-card color-gold">
+            <div class="card-inner">
+                <div class="icon-circle gold-circle">
+                    <i class="fas fa-hand-holding-heart"></i>
+                </div>
+                <div class="card-text">
+                    <h4>BECOME A PARTNER OR GIVE ONLINE</h4>
+                    <p>Your generosity helps us reach more lives and expand God's kingdom.</p>
+                    <a href="give.html" class="learn-more gold-link">GIVE NOW →</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="service-card color-red">
+            <div class="card-inner">
+                <div class="icon-circle red-circle">
+                    <i class="fas fa-wifi"></i>
+                </div>
+                <div class="card-text">
+                    <h4>JOIN OUR ONLINE CHURCH</h4>
+                    <p>Worship with us live from anywhere in the world.</p>
+                    <a href="livebroadcast.html" class="learn-more red-link">WATCH LIVE →</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="service-card color-blue">
+            <div class="card-inner">
+                <div class="icon-circle blue-circle">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="card-text">
+                    <h4>ENROLL INTO DISCIPLESHIP CLASS</h4>
+                    <p>Grow deeper in your faith through our discipleship training.</p>
+                    <a href="discipleship.html" class="learn-more blue-link">ENROLL NOW →</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="service-card color-gold">
+            <div class="card-inner">
+                <div class="icon-circle gold-circle">
+                    <i class="fas fa-book-open"></i>
+                </div>
+                <div class="card-text">
+                    <h4>CONNECT TO GOD'S WORD</h4>
+                    <p>Dive into powerful teachings and resources to strengthen your walk with God.</p>
+                    <a href="livebroadcast.html" class="learn-more gold-link">EXPLORE →</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="service-card color-red">
+            <div class="card-inner">
+                <div class="icon-circle red-circle">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="card-text">
+                    <h4>SEND IN YOUR PRAYER REQUEST</h4>
+                    <p>Share your prayer requests; we stand with you faithfully in prayer.</p>
+                    <a href="prayer.html" class="learn-more red-link">LEARN MORE →</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ========== EVENTS & TESTIMONY SECTION ========== -->
+<section class="events-testimony">
+    <div class="container split-section">
+       <div class="events-left">
+
+    <div class="section-header">
+        <h3>UPCOMING EVENTS</h3>
+        <a href="events.html" class="view-all">VIEW ALL EVENTS →</a>
+    </div>
+
+    <!-- Dynamic Event Slider -->
+    <div class="event-slider-wrapper">
+
+        <div class="event-items" id="eventContainer">
+            <!-- EVENTS AUTO GENERATED HERE -->
+        </div>
+
+    </div>
+
+</div>
+
+
+
+        <div class="testimony-right">
+            <div class="testimony-overlay"></div>
+            <img src="https://via.placeholder.com/800x400/222/555?text=Raised+Hands" alt="Testimony Image" class="testimony-bg">
+            <div class="testimony-content">
+                <i class="fas fa-quote-left quote-icon"></i>
+                <p>UNP Church, Pastor Daniel, and Prophetess Patience have been a tremendous blessing to my life spiritually, physically, and all around. Through their prayers, guidance, and support, I successfully completed College and University. Today, I am proudly a Master’s Degree holder. I sincerely thank Pastor and Prophetess for believing in me and seeing me through - Bro Michael Obinna.</p>
+                <a href="testimony.html" class="btn btn-gold-fill">SHARE YOUR TESTIMONY <i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========== MAIN FOOTER (Navy Blue + World Map Pattern) ========== -->
+<footer class="main-footer">
+    <!-- SVG World Map as faded background pattern -->
+    <div class="footer-map-overlay">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" class="world-map-svg" aria-hidden="true">
+            <!-- Simplified world map continents as paths -->
+            <!-- North America -->
+            <path d="M95,80 L135,70 L160,80 L175,95 L170,115 L155,130 L145,150 L130,160 L120,155 L105,145 L90,130 L85,110 L90,95 Z" />
+            <path d="M130,160 L145,170 L150,185 L140,200 L125,205 L115,195 L110,180 L120,168 Z" />
+            <!-- Greenland -->
+            <path d="M175,45 L200,40 L215,50 L210,65 L195,70 L180,65 L175,55 Z" />
+            <!-- South America -->
+            <path d="M185,210 L210,205 L230,215 L235,235 L230,260 L220,280 L205,295 L190,285 L180,265 L175,245 L178,225 Z" />
+            <!-- Europe -->
+            <path d="M430,70 L460,65 L480,75 L485,90 L475,105 L460,110 L445,105 L435,90 Z" />
+            <path d="M460,110 L480,108 L490,120 L480,130 L465,128 L455,118 Z" />
+            <!-- Africa -->
+            <path d="M440,130 L480,125 L505,135 L515,160 L510,190 L500,220 L485,245 L465,255 L445,245 L430,220 L425,190 L428,160 Z" />
+            <!-- Asia -->
+            <path d="M490,60 L560,50 L630,55 L680,70 L710,85 L720,105 L700,120 L670,125 L640,115 L610,110 L580,105 L555,95 L530,85 L505,80 Z" />
+            <path d="M600,120 L640,115 L670,125 L680,145 L665,160 L640,165 L620,155 L605,140 Z" />
+            <path d="M680,145 L710,140 L730,155 L725,175 L710,180 L690,170 Z" />
+            <!-- India -->
+            <path d="M590,155 L615,150 L625,170 L615,195 L600,200 L585,185 L582,165 Z" />
+            <!-- Southeast Asia -->
+            <path d="M680,175 L705,170 L720,185 L715,200 L700,205 L685,195 Z" />
+            <!-- Australia -->
+            <path d="M710,270 L760,260 L800,270 L815,295 L810,320 L790,335 L760,338 L735,325 L715,305 L708,285 Z" />
+            <!-- Japan -->
+            <path d="M740,105 L755,100 L765,110 L760,125 L748,128 L738,118 Z" />
+            <!-- UK/Ireland -->
+            <path d="M415,78 L428,75 L432,85 L425,93 L415,90 Z" />
+            <!-- Indonesia -->
+            <path d="M700,215 L725,210 L740,220 L738,232 L720,235 L705,228 Z" />
+            <path d="M745,220 L765,218 L775,228 L770,238 L752,240 L742,232 Z" />
+            <!-- Madagascar -->
+            <path d="M510,255 L520,250 L528,262 L524,278 L514,280 L507,268 Z" />
+            <!-- New Zealand -->
+            <path d="M830,330 L840,325 L848,335 L845,348 L835,350 L828,340 Z" />
+        </svg>
+    </div>
+
+    <div class="container footer-grid">
+        <div class="footer-col-1">
+            <div class="footer-logo">
+                <img src="logo2.png" alt="Footer Logo" style="width:50px;height:50px;object-fit:contain;">
+                <div class="footer-logo-text">
+                    <span>UNITED NATIONS</span>
+                    <span>PENTECOSTAL CHURCH</span>
+                    <span class="footer-slogan">A Church for All Nations</span>
+                </div>
+            </div>
+            <p class="footer-mission">Winning souls, building believers, serving communities.</p>
+            <div class="footer-social">
+                <a href="https://www.facebook.com/UNPChurch"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.x.com/unpchurch"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.youtube.com/@unitednationspentecostalch9889"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.facebook.com/UNPChurch"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h5>QUICK LINKS</h5>
+            <ul>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="pastors.html">Our Pastors</a></li>
+                <li><a href="about.html">Ministries</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h5>RESOURCES</h5>
+            <ul>
+                <li><a href="livebroadcast.html">Sermons</a></li>
+                <li><a href="discipleship.html">Bible Study</a></li>
+                <li><a href="prayer.html">Prayer Requests</a></li>
+                <li><a href="testimony.html">Testimonies</a></li>
+                <li><a href="give.html">Give Online</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h5>CONTACT US</h5>
+            <ul class="contact-list">
+                <li><i class="fas fa-map-marker-alt"></i> 1494 Ocean Avenue, Brooklyn, New York 11230</li>
+                <li><i class="fas fa-phone-alt"></i> 718-490-7987 or 917-674-3674</li>
+                <li><i class="fas fa-envelope"></i> contactus@unpchurch.org</li>
+            </ul>
+        </div>
+
+        <div class="footer-reach">
+            <p class="reach-text">Reaching the world<br><strong>FOR CHRIST</strong></p>
+        </div>
+    </div>
+</footer>
+
+<footer class="bottom-bar">
+    <div class="container bottom-bar-container">
+        <p class="copyright">&copy; 2026 United Nations Pentecostal Church. All Rights Reserved.</p>
+        <div class="bottom-links">
+            <a href="#">Privacy Policy</a>
+            <span class="separator">|</span>
+            <a href="#">Terms of Use</a>
+        </div>
+    </div>
+</footer>
+
+<!-- ========== SLIDER JAVASCRIPT ========== -->
+<script>
+    // ---- Build the pagination dots dynamically ----
+    const totalSlides = 10;
+    let currentSlide = 0;
+    let autoSlideTimer;
+
+    const dotsContainer = document.getElementById('sliderDots');
+    for (let i = 0; i < totalSlides; i++) {
+        const dot = document.createElement('span');
+        dot.classList.add('dot');
+        if (i === 0) dot.classList.add('active');
+        dot.addEventListener('click', () => goToSlide(i));
+        dotsContainer.appendChild(dot);
+    }
+
+    function getSlides() {
+        return document.querySelectorAll('.hero-slider .slide');
+    }
+
+    function getDots() {
+        return document.querySelectorAll('#sliderDots .dot');
+    }
+
+    function goToSlide(index) {
+        const slides = getSlides();
+        const dots   = getDots();
+
+        // Remove active from current
+        slides[currentSlide].classList.remove('active');
+        dots[currentSlide].classList.remove('active');
+
+        // Wrap around
+        currentSlide = (index + totalSlides) % totalSlides;
+
+        // Activate new slide
+        slides[currentSlide].classList.add('active');
+        dots[currentSlide].classList.add('active');
+
+        // Reset auto-slide timer
+        resetAutoSlide();
+    }
+
+    function changeSlide(direction) {
+        goToSlide(currentSlide + direction);
+    }
+
+    function resetAutoSlide() {
+        clearInterval(autoSlideTimer);
+        autoSlideTimer = setInterval(() => changeSlide(1), 5000);
+    }
+
+    // Start auto-sliding every 5 seconds
+    resetAutoSlide();
+</script>
+
+<script>
+/* =========================================
+   DYNAMIC CHURCH EVENTS SYSTEM
+========================================= */
+
+const eventContainer = document.getElementById("eventContainer");
+
+/* -------- HELPERS -------- */
+
+function formatMonth(date) {
+    return date.toLocaleString('default', { month: 'short' }).toUpperCase();
+}
+
+function formatDate(date) {
+    return date.toLocaleDateString('en-US', {
+        month: 'long',
+        day: 'numeric',
+        year: 'numeric'
+    });
+}
+
+function getNextWeekday(dayOfWeek, hour = 0) {
+    const now = new Date();
+    const result = new Date(now);
+
+    result.setHours(hour, 0, 0, 0);
+
+    while (result.getDay() !== dayOfWeek || result <= now) {
+        result.setDate(result.getDate() + 1);
+    }
+
+    return result;
+}
+
+/* First Sunday of next month */
+function getFirstSundayNextMonth() {
+    const now = new Date();
+
+    let year = now.getFullYear();
+    let month = now.getMonth() + 1;
+
+    if (month > 11) {
+        month = 0;
+        year++;
+    }
+
+    const date = new Date(year, month, 1);
+
+    while (date.getDay() !== 0) {
+        date.setDate(date.getDate() + 1);
+    }
+
+    return date;
+}
+
+/* Second Sunday of next month */
+function getSecondSundayNextMonth() {
+    const firstSunday = getFirstSundayNextMonth();
+
+    const secondSunday = new Date(firstSunday);
+    secondSunday.setDate(secondSunday.getDate() + 7);
+
+    return secondSunday;
+}
+
+/* Third Saturday of current month */
+function getThirdSaturday() {
+    const now = new Date();
+
+    const date = new Date(now.getFullYear(), now.getMonth(), 1);
+
+    while (date.getDay() !== 6) {
+        date.setDate(date.getDate() + 1);
+    }
+
+    date.setDate(date.getDate() + 14);
+
+    if (date < now) {
+        return getThirdSaturdayNextMonth();
+    }
+
+    return date;
+}
+
+function getThirdSaturdayNextMonth() {
+    const now = new Date();
+
+    const date = new Date(now.getFullYear(), now.getMonth() + 1, 1);
+
+    while (date.getDay() !== 6) {
+        date.setDate(date.getDate() + 1);
+    }
+
+    date.setDate(date.getDate() + 14);
+
+    return date;
+}
+
+/* Last Saturday */
+function getLastSaturday() {
+    const now = new Date();
+
+    const date = new Date(now.getFullYear(), now.getMonth() + 1, 0);
+
+    while (date.getDay() !== 6) {
+        date.setDate(date.getDate() - 1);
+    }
+
+    if (date < now) {
+        return getLastSaturdayNextMonth();
+    }
+
+    return date;
+}
+
+function getLastSaturdayNextMonth() {
+    const now = new Date();
+
+    const date = new Date(now.getFullYear(), now.getMonth() + 2, 0);
+
+    while (date.getDay() !== 6) {
+        date.setDate(date.getDate() - 1);
+    }
+
+    return date;
+}
+
+/* -------- EVENTS -------- */
+
+const events = [
+
+    {
+        title: "Friday Victory Service",
+        date: getNextWeekday(5, 0),
+        time: "12:00 AM",
+        venue: "Main Sanctuary",
+        color: "date-may"
+    },
+
+    {
+        title: "Glory Reign Service",
+        date: getNextWeekday(0, 10),
+        time: "10:00 AM",
+        venue: "Main Sanctuary",
+        color: "date-may-alt"
+    },
+
+    {
+        title: "Super Sunday Service",
+        date: getFirstSundayNextMonth(),
+        time: "10:00 AM",
+        venue: "Main Sanctuary",
+        color: "date-jun"
+    },
+
+    {
+        title: "Global Communion Service",
+        date: getSecondSundayNextMonth(),
+        time: "10:00 AM",
+        venue: "Main Sanctuary",
+        color: "date-may"
+    },
+
+    {
+        title: "Discipleship Class",
+        date: getThirdSaturday(),
+        time: "10:00 AM",
+        venue: "Main Sanctuary",
+        color: "date-may-alt"
+    },
+
+    {
+        title: "Leaders & Workers Conference",
+        date: getLastSaturday(),
+        time: "10:00 AM",
+        venue: "Main Sanctuary",
+        color: "date-jun"
+    }
+
+];
+
+/* SORT EVENTS BY DATE */
+events.sort((a, b) => a.date - b.date);
+
+/* -------- RENDER EVENTS -------- */
+
+events.forEach((event, index) => {
+
+    const eventHTML = `
+
+    <div class="event-item ${index === 0 ? 'active' : ''}">
+
+        <div class="event-calendar ${event.color}">
+            <span class="month">${formatMonth(event.date)}</span>
+            <span class="day">${event.date.getDate()}</span>
+        </div>
+
+        <div class="event-info">
+            <h4>${event.title}</h4>
+
+            <p>
+                <i class="far fa-clock"></i>
+                ${formatDate(event.date)} | ${event.time}
+            </p>
+
+            <p>
+                <i class="fas fa-map-marker-alt"></i>
+                ${event.venue}
+            </p>
+        </div>
+
+    </div>
+
+    `;
+
+    eventContainer.innerHTML += eventHTML;
+
+});
+
+/* =========================================
+   AUTO SLIDE EVENTS
+========================================= */
+
+const eventItems = document.querySelectorAll('.event-item');
+
+let currentEvent = 0;
+
+function rotateEvents() {
+
+    eventItems[currentEvent].classList.remove('active');
+
+    currentEvent++;
+
+    if (currentEvent >= eventItems.length) {
+        currentEvent = 0;
+    }
+
+    eventItems[currentEvent].classList.add('active');
+
+}
+
+setInterval(rotateEvents, 10000);
+</script>
+
+</body>
+</html>
